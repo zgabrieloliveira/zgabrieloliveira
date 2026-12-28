@@ -17,8 +17,6 @@
 
 ---
 
-📍 Based in Brazil (UTC-3)
-
 ### 👨‍💻 Software Architect & Backend Engineer
 Software engineer with nearly three years of experience building production systems in Java and .NET for large organizations in energy, oil & gas, public safety, and pulp & paper.
 Currently the technical owner of a platform used by LD Celulose and hundreds of supplier companies, where I led the modernization of a legacy monolith into a modular, DDD-based architecture — incrementally, with no downtime. Previously built event-driven microservices, messaging integrations, and multi-tenant systems for clients including Petrobras and Brazil's National Civil Defense.
@@ -79,3 +77,7 @@ Here’s what I’ve been building and testing lately.
 * **Real-Time Systems:** Implementing live event broadcasting and instant state synchronization using SignalR and Websockets.
 * **Event-Driven Resilience:** Fault-tolerant pipelines with Kafka & Circuit Breakers.
 * **DevOps & Infrastructure:** Orchestrating complex environments with Docker Compose, including multi-service networking between API, Workers, and Cache.
+
+---
+
+📍 Based in Brazil (UTC-3)
