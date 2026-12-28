@@ -18,7 +18,7 @@
 ---
 
 ### 👨‍💻 Software Architect & Backend Engineer
-Backend software engineer with nearly three years of experience building production systems in Java and .NET for large organizations in energy, oil & gas, public safety, and pulp & paper.
+Software engineer with nearly three years of experience building production systems in Java and .NET for large organizations in energy, oil & gas, public safety, and pulp & paper.
 Currently the technical owner of a platform used by LD Celulose and hundreds of supplier companies, where I led the modernization of a legacy monolith into a modular, DDD-based architecture — incrementally, with no downtime. Previously built event-driven microservices, messaging integrations, and multi-tenant systems for clients including Petrobras and Brazil's National Civil Defense.
 I care about software architecture: choosing the right boundaries, weighing trade-offs, and designing systems that stay maintainable as they grow.
 
