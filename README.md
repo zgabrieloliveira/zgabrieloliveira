@@ -17,16 +17,19 @@
 
 ---
 
+📍 Based in Brazil (UTC-3)
+
 ### 👨‍💻 Software Architect & Backend Engineer
 Software engineer with nearly three years of experience building production systems in Java and .NET for large organizations in energy, oil & gas, public safety, and pulp & paper.
 Currently the technical owner of a platform used by LD Celulose and hundreds of supplier companies, where I led the modernization of a legacy monolith into a modular, DDD-based architecture — incrementally, with no downtime. Previously built event-driven microservices, messaging integrations, and multi-tenant systems for clients including Petrobras and Brazil's National Civil Defense.
 I care about software architecture: choosing the right boundaries, weighing trade-offs, and designing systems that stay maintainable as they grow.
 
 * **Software Architecture:** Experienced in designing scalable systems using **Clean Architecture**, **Design Patterns**, and **Domain-Driven Design (DDD)**.
-* **System Resilience:** Interested in fault-tolerance patterns and microservices stability, currently researching **resilience strategies** and patterns like **Circuit Breakers** for distributed architectures.
+  * **System Resilience:** Fault-tolerance patterns for distributed systems — Circuit Breakers, retries and idempotency, benchmarked in my undergraduate thesis.
 * **Enterprise Solutions:** Proven track record of delivering R&D solutions for large-scale players in the **energy, oil & gas, and public safety** sectors.
 * **Modern Backend Stack:** Expertise in developing robust APIs and microservices with a focus on **concurrency, event-driven messaging**, and secure data isolation.
 * **Development Lifecycle:** Full-cycle involvement from architectural design and technical specification to automated CI/CD pipelines and deployment.
+* **AI-Assisted Engineering:** Spec-driven development with AI tooling, automated tests as a safety net, and human review before every deploy.
 
 ---
 
