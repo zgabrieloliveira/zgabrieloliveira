@@ -18,7 +18,9 @@
 ---
 
 ### 👨‍💻 Software Architect & Backend Engineer
-Final-year Information Systems student with a strong academic background and over two years of professional experience building high-impact distributed systems.
+Backend software engineer with nearly three years of experience building production systems in Java and .NET for large organizations in energy, oil & gas, public safety, and pulp & paper.
+Currently the technical owner of a platform used by LD Celulose and hundreds of supplier companies, where I led the modernization of a legacy monolith into a modular, DDD-based architecture — incrementally, with no downtime. Previously built event-driven microservices, messaging integrations, and multi-tenant systems for clients including Petrobras and Brazil's National Civil Defense.
+I care about software architecture: choosing the right boundaries, weighing trade-offs, and designing systems that stay maintainable as they grow.
 
 * **Software Architecture:** Experienced in designing scalable systems using **Clean Architecture**, **Design Patterns**, and **Domain-Driven Design (DDD)**.
 * **System Resilience:** Interested in fault-tolerance patterns and microservices stability, currently researching **resilience strategies** and patterns like **Circuit Breakers** for distributed architectures.
