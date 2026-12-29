@@ -23,7 +23,7 @@ Currently the technical owner of a platform used by LD Celulose and hundreds of 
 I care about software architecture: choosing the right boundaries, weighing trade-offs, and designing systems that stay maintainable as they grow.
 
 * **Software Architecture:** Experienced in designing scalable systems using **Clean Architecture**, **Design Patterns**, and **Domain-Driven Design (DDD)**.
-  * **System Resilience:** Fault-tolerance patterns for distributed systems — Circuit Breakers, retries and idempotency, benchmarked in my undergraduate thesis.
+* **System Resilience:** Fault-tolerance patterns for distributed systems — Circuit Breakers, retries and idempotency, benchmarked in my undergraduate thesis.
 * **Enterprise Solutions:** Proven track record of delivering R&D solutions for large-scale players in the **energy, oil & gas, and public safety** sectors.
 * **Modern Backend Stack:** Expertise in developing robust APIs and microservices with a focus on **concurrency, event-driven messaging**, and secure data isolation.
 * **Development Lifecycle:** Full-cycle involvement from architectural design and technical specification to automated CI/CD pipelines and deployment.
